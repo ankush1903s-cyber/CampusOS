@@ -1,22 +1,28 @@
-# CampusOS — React + Glassmorphism
+# CampusOS — React Prototype
 
-A responsive frontend prototype based on the CampusOS partner briefing.
+A responsive CampusOS application prototype based on the 7-page **CampusOS Partner Pitch**.
+
+## Features
+- Student dashboard with task progress, upcoming deadlines and campus pulse
+- Notices feed with search and category filters
+- Assignment manager: add, complete, filter and delete tasks
+- Study-material library: upload local files into the browser prototype and remove them
+- CampusOS AI assistant demo with workspace-aware answers and explicit uncertainty
+- Student / Teacher / Admin role preview
+- Settings and demo-data reset
+- Responsive glassmorphism UI with animated transitions
 
 ## Run locally
-1. Install Node.js (or open this project in a React/Vite workspace such as Replit).
-2. In the project terminal, run `npm install`.
-3. Run `npm run dev`.
-4. Open the local preview URL shown by Vite.
+```bash
+npm install
+npm run dev
+```
 
-## Included
-- Responsive glassmorphism dashboard
-- Overview, notices, assignments, study materials and AI assistant screens
-- Add assignment modal and mark-complete interaction
-- Notice category filters and workspace search
-- Demo assistant with clearly labelled sample responses
+## Build for Vercel
+```bash
+npm run build
+```
+Vercel settings: Framework Preset **Vite**, Build Command `npm run build`, Output Directory `dist`.
 
 ## Important prototype notes
-- Data is stored only in React state; refreshing resets sample tasks.
-- The AI assistant is a frontend demo, not connected to an AI model or college records.
-- Notices and study materials are sample content.
-- Authentication, database, file uploads, notifications and verified AI retrieval require a backend and are not included.
+This is a front-end prototype. Tasks, notices and material metadata persist in browser `localStorage`. Uploaded file bytes are not sent to a server and are not durable cloud storage. AI replies are deterministic demo responses, not a connected LLM or official college database. Authentication, role permissions, real notifications, verified college data, payments, cloud file storage and production AI/RAG need backend integration before launch.
